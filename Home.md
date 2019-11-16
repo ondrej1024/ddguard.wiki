@@ -1,6 +1,6 @@
 Welcome to the DD-Guard Wiki!
 
-This space is dedicated to the coordination of the project activities. It should help anyone who wants to contribute getting started.
+This space is dedicated to the coordination of the project activities. It should help anyone who wants to contribute getting started quickly.
 
 # Project Status
 
@@ -21,9 +21,9 @@ I am also looking into an uploader option to [Tidepool](https://www.tidepool.org
 
 Also the [Pushover](https://pushover.net/) service could be integrated quite easily. This would allow to send notifications of critical events to the smartphone.
 
-All these services need to some configuration (e.g access tokens and web URL). This is currently done with an ini style configuration file which is edited manually on the gateway. To make this more user friendly a nice and intuitive configuration web interface is needed. 
+All these services need some configuration (e.g access tokens and web URL). This is currently done with an ini style configuration file which is edited manually on the gateway. To make this more user friendly a nice and intuitive configuration web interface is needed. 
 
-In order to access this web interface accessible we also need a way to connect to the gateway from the smartphone or PC. There are many ways to do this but I prefer to run the gateway in Wifi access point mode to until the configuration is complete, including Wifi setup to connect to the local Wifi as client device.
+In order to make this web interface accessible we also need a way to connect to the gateway easily from the smartphone or PC. There are a few ways to do this. The solution I prefer is running the gateway in Wifi access point mode initially until the configuration is complete, so the user can reach the gateway connecting to the Wifi network it provides. The initial configuration will include the credential for the local Wifi so the gateway can connect to it as  client device subsequently.
 
 ## The Cloud service
 
