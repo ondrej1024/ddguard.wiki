@@ -27,4 +27,20 @@ In order to make this web interface accessible we also need a way to connect to 
 
 ## The Cloud service
 
+Currently the [Blynk server](https://github.com/blynkkk/blynk-server) is used as cloud service to forward data from the gateway to the smartphone app. This is an open source IoT platform. There is a public instance running at [blynk-cloud.com](http://blynk-cloud.com) which is ready to use so no setup is needed. However the complete source code and installation instructions are provided on Github so it would also be possible to run a private instance of this service. 
+
+It provides a very easy to use REST API and Websocket interface which is used both to send data from the gateway and to receive this data on the app. The [API doc](https://blynkapi.docs.apiary.io) is is publicly available.
+
+At the moment I don't see any reason to change the cloud service.
+
 ## The Smartphone app
+
+Blynk also provides a Smartphone app both for iOS and Android which can be used free of charge to build a working prototype app which displays the data sent from the gateway. It is a "point and click" system, very easy to use. While this is really nice get quick results, it does not allow you to publish this app on the official stores, unless you pay for a (very expensive) subscription plan.
+
+So we need to write a new app from scratch, which can receive the data from the Blynk cloud service through the REST API or Websocket interface. The app should be open source and be  published on the official stores, so the users can easily install it avoiding side loading or rooting the smartphone.
+
+I need particular help in this area as I have no experience with smartphone app development.
+
+## Web user interface
+
+As an optional user interface a simple Web page (Javascript) could be implemented, leveraging on the Blynk API. This would allow to see the data sent from the gateway not only on the smartphone but also in a Webbrowser window on a PC. 
