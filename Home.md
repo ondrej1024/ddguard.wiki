@@ -15,7 +15,7 @@ The gateway device I am currently using is an [RPi3](https://www.raspberrypi.org
 ### Software
 The gateway runs a Python application which reads the sensor and pump data from the 670G and forwards it to the [Blynk](https://blynk.io/) cloud service. This is a very easy way to get the data to display on a Smartphone app. Having this working at the moment, more system integrations are planned.
 
-I have already started working on the [Nightscout](http://www.nightscout.info) uploader option so people who want to view the data via their personal Nightscout cloud server will be able to do so.
+Also the initial version of the [Nightscout](http://www.nightscout.info) uploader is implemented, so people who want to view real time data via their personal Nightscout cloud server can do so.
 
 I am also looking into an uploader option to [Tidepool](https://www.tidepool.org) which is an excellent cloud service for diabetes data management.
 
